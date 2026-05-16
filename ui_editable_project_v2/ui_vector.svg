@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="940" viewBox="0 0 1720 940">
+<defs>
+  <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff982e"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+  <linearGradient id="alertGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7515"/><stop offset="1" stop-color="#ff5a0c"/></linearGradient>
+  <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".8" stop-color="#f5f5f5"/></linearGradient>
+  <linearGradient id="barBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9bd"/><stop offset="1" stop-color="#ffe8d8"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity="0.18"/></filter>
+  <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity="0.28"/></filter>
+  
+      <symbol id="icon-bin-smart" viewBox="0 0 128 128">
+        <path d="M45 28h38l5 12H40l5-12Z" fill="#fff0d9" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="36" y="39" width="56" height="10" rx="3" fill="#ff9828" stroke="#555" stroke-width="5"/>
+        <path d="M43 49h42l-5 61H48L43 49Z" fill="#f7f7f7" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
+        <g transform="translate(51 64) scale(.44)" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M29 8 18 27h11"/>
+          <path d="m18 27 2-11"/>
+          <path d="M37 10h9l12 21"/>
+          <path d="m58 31-10-4"/>
+          <path d="M52 43 45 55H22"/>
+          <path d="m22 55 8-8"/>
+          <path d="M12 43 7 35l8-14"/>
+          <path d="m7 35 11-2"/>
+        </g>
+        <path d="M93 28c12 3 21 12 24 24M93 39c7 2 12 7 14 14" fill="none" stroke="#ff9828" stroke-width="5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-recycle" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M29 9 18 27h12"/>
+          <path d="m18 27 2-12"/>
+          <path d="M37 11h9l11 20"/>
+          <path d="m57 31-11-4"/>
+          <path d="M52 43 45 55H23"/>
+          <path d="m23 55 8-8"/>
+          <path d="M12 43 7 35l8-14"/>
+          <path d="m7 35 12-2"/>
+        </g>
+      </symbol>
+      <symbol id="icon-kitchen" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 44c6 5 17 5 23 0"/>
+          <path d="M17 34c7 6 23 7 33 1"/>
+          <path d="M22 25c3 3 9 5 15 5"/>
+          <path d="M37 14c8 1 13 6 15 14-8 1-15-3-19-10"/>
+          <path d="M31 17c-1 7-6 13-13 16"/>
+          <path d="m45 25 8-6 5 8-8 5"/>
+        </g>
+        <circle cx="14" cy="25" r="3.2" fill="currentColor"/>
+        <circle cx="20" cy="17" r="2.8" fill="currentColor"/>
+        <circle cx="48" cy="46" r="3" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-hazard" viewBox="0 0 64 64">
+        <path d="M18 18h28l-3 36H21L18 18Z" fill="currentColor"/>
+        <path d="M14 14h36M25 10h14" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M26 31 38 43M38 31 26 43" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-other" viewBox="0 0 64 64">
+        <path d="M22 12c5-5 14-4 18 2l3 5 5-3-1 16-15-6 6-3-3-5c-2-3-7-4-10-1l-4 4-5-5 6-4Z" fill="currentColor"/>
+        <path d="M52 38c2 7-2 14-9 16h-8v6L24 49l11-11v7h7c3-1 5-4 4-7l-2-5 7-3 1 8Z" fill="currentColor" opacity=".8"/>
+        <path d="M12 39c-4-6-2-14 4-18l6-4 4 6-6 4c-3 2-4 6-2 9l3 5 5-3-2 16-14-7 6-2-4-6Z" fill="currentColor" opacity=".9"/>
+      </symbol>
+      <symbol id="icon-wrench" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 50 49 16"/>
+          <path d="m44 11 9 9"/>
+          <path d="M20 54 11 45"/>
+          <path d="M16 16 50 50"/>
+          <path d="m47 54 7-7"/>
+          <path d="M10 10h9l3 8-5 5-8-3v-9Z"/>
+        </g>
+      </symbol>
+      <symbol id="icon-package" viewBox="0 0 64 64">
+        <path d="M16 21h32l-4 34H20L16 21Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M22 21c0-8 4-12 10-12s10 4 10 12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M32 30v15M24.5 37.5h15" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-power" viewBox="0 0 64 64"><path d="M32 8v23" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M22 15a23 23 0 1 0 20 0" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></symbol>
+      <symbol id="icon-refresh" viewBox="0 0 64 64"><path d="M49 21a20 20 0 0 0-32-6l-5 5m0 0h12m-12 0V8M15 43a20 20 0 0 0 32 6l5-5m0 0H40m12 0v12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-home" viewBox="0 0 64 64"><path d="M8 30 32 10l24 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 29v25h32V29" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M27 54V39h10v15" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-stats" viewBox="0 0 64 64"><path d="M30 8v24h24C53 19 43 9 30 8Z" fill="none" stroke="currentColor" stroke-width="5"/><path d="M26 14a22 22 0 1 0 22 22H26V14Z" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+      <symbol id="icon-bell" viewBox="0 0 64 64"><path d="M18 47h28l-4-5V29c0-8-4-14-10-14s-10 6-10 14v13l-4 5Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M27 51c2 5 8 5 10 0" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></symbol>
+      <symbol id="icon-settings" viewBox="0 0 64 64"><path d="M28 6h8l3 8a22 22 0 0 1 5 3l8-2 4 7-6 6a22 22 0 0 1 0 8l6 6-4 7-8-2a22 22 0 0 1-5 3l-3 8h-8l-3-8a22 22 0 0 1-5-3l-8 2-4-7 6-6a22 22 0 0 1 0-8l-6-6 4-7 8 2a22 22 0 0 1 5-3l3-8Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle cx="32" cy="32" r="9" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+    
+</defs>
+<style>text{font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',Arial,sans-serif;}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="36" y="48" font-size="32" font-weight="800" fill="#111">二大学院竞赛项目 UI 可编辑界面 v2</text>
+<rect x="36" y="70" width="390" height="844" rx="28" fill="url(#screenBg)" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="60" y="99" font-size="14" font-weight="700">10:09</text>
+<text x="354" y="99" font-size="12" font-weight="700">▮▮▮ ︿ ▰</text>
+<path d="M36 70h390v148c0 24-20 44-44 44H80c-24 0-44-20-44-44V70Z" fill="url(#orangeGrad)"/>
+<text x="231" y="151" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">智能垃圾桶</text>
+<rect x="36" y="842" width="390" height="72" rx="0" fill="rgba(255,255,255,0.96)" stroke="rgba(0,0,0,.08)" stroke-width="1"/>
+<g color="#ff7a1a"><use href="#icon-home" x="70.75" y="850" width="28" height="28"/></g>
+<text x="84.75" y="892" font-size="12" font-weight="700" fill="#ff7a1a" text-anchor="middle">首页</text>
+<g color="#222"><use href="#icon-stats" x="168.25" y="850" width="28" height="28"/></g>
+<text x="182.25" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">统计</text>
+<g color="#222"><use href="#icon-bell" x="265.75" y="850" width="28" height="28"/></g>
+<text x="279.75" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">提醒</text>
+<g color="#222"><use href="#icon-settings" x="363.25" y="850" width="28" height="28"/></g>
+<text x="377.25" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">设置</text>
+<rect x="70" y="170" width="322" height="250" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<g color="#111"><use href="#icon-bin-smart" x="168" y="184" width="128" height="128"/></g>
+<text x="138" y="344" font-size="20" font-weight="800" fill="#111" text-anchor="start">设备在线状态：</text>
+<text x="254" y="344" font-size="20" font-weight="800" fill="#22b957" text-anchor="start">在线</text>
+<circle cx="306" cy="338" r="5" fill="#22b957"/>
+<text x="138" y="374" font-size="20" font-weight="800" fill="#111" text-anchor="start">当前运行状态： 待机</text>
+<rect x="70" y="436" width="322" height="290" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<rect x="96" y="464" width="36" height="172" rx="14" fill="url(#barBg)" stroke="none" stroke-width="0"/>
+<rect x="96" y="567.2" width="36" height="68.8" rx="12" fill="url(#orangeGrad)"/>
+<text x="114" y="556" font-size="16" font-weight="700" fill="#111" text-anchor="middle">40%</text>
+<text x="114" y="661" font-size="16" font-weight="700" fill="#111" text-anchor="middle">可回收物</text>
+<text x="114" y="684" font-size="20" font-weight="700" fill="#111" text-anchor="middle">40%</text>
+<rect x="170" y="464" width="36" height="172" rx="14" fill="url(#barBg)" stroke="none" stroke-width="0"/>
+<rect x="170" y="507.0" width="36" height="129.0" rx="12" fill="url(#orangeGrad)"/>
+<text x="188" y="556" font-size="16" font-weight="700" fill="#111" text-anchor="middle">75%</text>
+<text x="188" y="661" font-size="16" font-weight="700" fill="#111" text-anchor="middle">厨余垃圾</text>
+<text x="188" y="684" font-size="20" font-weight="700" fill="#111" text-anchor="middle">75%</text>
+<rect x="244" y="464" width="36" height="172" rx="14" fill="url(#barBg)" stroke="none" stroke-width="0"/>
+<rect x="244" y="610.2" width="36" height="25.8" rx="12" fill="url(#orangeGrad)"/>
+<text x="262" y="556" font-size="16" font-weight="700" fill="#111" text-anchor="middle">15%</text>
+<text x="262" y="661" font-size="16" font-weight="700" fill="#111" text-anchor="middle">有害垃圾</text>
+<text x="262" y="684" font-size="20" font-weight="700" fill="#111" text-anchor="middle">15%</text>
+<rect x="318" y="464" width="36" height="172" rx="14" fill="url(#barBg)" stroke="none" stroke-width="0"/>
+<rect x="318" y="541.4" width="36" height="94.6" rx="12" fill="url(#orangeGrad)"/>
+<text x="336" y="556" font-size="16" font-weight="700" fill="#111" text-anchor="middle">55%</text>
+<text x="336" y="661" font-size="16" font-weight="700" fill="#111" text-anchor="middle">其他垃圾</text>
+<text x="336" y="684" font-size="20" font-weight="700" fill="#111" text-anchor="middle">55%</text>
+<rect x="70" y="746" width="322" height="54" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="86" y="780" font-size="19" font-weight="800" fill="#111" text-anchor="start">今日投放：25次</text>
+<text x="238" y="780" font-size="19" font-weight="800" fill="#111" text-anchor="start">今日打包：3次</text>
+<rect x="460" y="70" width="390" height="844" rx="28" fill="url(#screenBg)" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="484" y="99" font-size="14" font-weight="700">10:09</text>
+<text x="778" y="99" font-size="12" font-weight="700">▮▮▮ ︿ ▰</text>
+<path d="M460 70h390v148c0 24-20 44-44 44H504c-24 0-44-20-44-44V70Z" fill="url(#orangeGrad)"/>
+<text x="655" y="151" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">分类统计</text>
+<rect x="460" y="842" width="390" height="72" rx="0" fill="rgba(255,255,255,0.96)" stroke="rgba(0,0,0,.08)" stroke-width="1"/>
+<g color="#222"><use href="#icon-home" x="494.75" y="850" width="28" height="28"/></g>
+<text x="508.75" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">首页</text>
+<g color="#ff7a1a"><use href="#icon-stats" x="592.25" y="850" width="28" height="28"/></g>
+<text x="606.25" y="892" font-size="12" font-weight="700" fill="#ff7a1a" text-anchor="middle">统计</text>
+<g color="#222"><use href="#icon-bell" x="689.75" y="850" width="28" height="28"/></g>
+<text x="703.75" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">提醒</text>
+<g color="#222"><use href="#icon-settings" x="787.25" y="850" width="28" height="28"/></g>
+<text x="801.25" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">设置</text>
+<text x="508" y="244" font-size="18" font-weight="800" fill="#111" text-anchor="start">今日投放总数：112次</text>
+<rect x="494" y="258" width="137" height="126" rx="10" fill="#e8f4ff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<g color="#267bdc"><use href="#icon-recycle" x="537" y="268" width="50" height="50"/></g>
+<text x="562.5" y="336" font-size="18" font-weight="800" fill="#111" text-anchor="middle">可回收物</text>
+<text x="562.5" y="363" font-size="20" font-weight="800" fill="#111" text-anchor="middle">35次</text>
+<rect x="642" y="258" width="137" height="126" rx="10" fill="#e8faeb" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<g color="#159448"><use href="#icon-kitchen" x="685" y="268" width="50" height="50"/></g>
+<text x="710.5" y="336" font-size="18" font-weight="800" fill="#111" text-anchor="middle">厨余垃圾</text>
+<text x="710.5" y="363" font-size="20" font-weight="800" fill="#111" text-anchor="middle">50次</text>
+<rect x="494" y="396" width="137" height="126" rx="10" fill="#ffe6e8" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<g color="#d71920"><use href="#icon-hazard" x="537" y="406" width="50" height="50"/></g>
+<text x="562.5" y="474" font-size="18" font-weight="800" fill="#111" text-anchor="middle">有害垃圾</text>
+<text x="562.5" y="501" font-size="20" font-weight="800" fill="#111" text-anchor="middle">5次</text>
+<rect x="642" y="396" width="137" height="126" rx="10" fill="#eee" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<g color="#777"><use href="#icon-other" x="685" y="406" width="50" height="50"/></g>
+<text x="710.5" y="474" font-size="18" font-weight="800" fill="#111" text-anchor="middle">其他垃圾</text>
+<text x="710.5" y="501" font-size="20" font-weight="800" fill="#111" text-anchor="middle">22次</text>
+<rect x="494" y="548" width="322" height="184" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="508" y="578" font-size="18" font-weight="800" fill="#111" text-anchor="start">本周投放趋势</text>
+<text x="720" y="578" font-size="14" font-weight="400" fill="#555" text-anchor="start">10/18–10/24</text>
+<line x1="508" y1="604" x2="802" y2="604" stroke="#ddd"/>
+<line x1="508" y1="632" x2="802" y2="632" stroke="#ddd"/>
+<line x1="508" y1="660" x2="802" y2="660" stroke="#ddd"/>
+<rect x="519" y="637.4" width="18" height="54.6" rx="3" fill="#ff7a1a"/>
+<text x="528" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Mon</text>
+<rect x="556" y="662.36" width="18" height="29.64" rx="3" fill="#ff7a1a"/>
+<text x="565" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Tue</text>
+<rect x="593" y="623.36" width="18" height="68.64" rx="3" fill="#ff7a1a"/>
+<text x="602" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Wed</text>
+<rect x="630" y="649.1" width="18" height="42.9" rx="3" fill="#ff7a1a"/>
+<text x="639" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Thu</text>
+<rect x="667" y="645.2" width="18" height="46.800000000000004" rx="3" fill="#ff7a1a"/>
+<text x="676" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Fri</text>
+<rect x="704" y="635.84" width="18" height="56.160000000000004" rx="3" fill="#ff7a1a"/>
+<text x="713" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Sat</text>
+<rect x="741" y="659.24" width="18" height="32.76" rx="3" fill="#ff7a1a"/>
+<text x="750" y="717" font-size="12" font-weight="400" fill="#111" text-anchor="middle">Sun</text>
+<rect x="884" y="70" width="390" height="844" rx="28" fill="url(#screenBg)" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="908" y="99" font-size="14" font-weight="700">10:09</text>
+<text x="1202" y="99" font-size="12" font-weight="700">▮▮▮ ︿ ▰</text>
+<path d="M884 70h390v148c0 24-20 44-44 44H928c-24 0-44-20-44-44V70Z" fill="url(#orangeGrad)"/>
+<text x="1079" y="151" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">满载提醒</text>
+<rect x="884" y="842" width="390" height="72" rx="0" fill="rgba(255,255,255,0.96)" stroke="rgba(0,0,0,.08)" stroke-width="1"/>
+<g color="#222"><use href="#icon-home" x="918.75" y="850" width="28" height="28"/></g>
+<text x="932.75" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">首页</text>
+<g color="#222"><use href="#icon-stats" x="1016.25" y="850" width="28" height="28"/></g>
+<text x="1030.25" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">统计</text>
+<g color="#ff7a1a"><use href="#icon-bell" x="1113.75" y="850" width="28" height="28"/></g>
+<text x="1127.75" y="892" font-size="12" font-weight="700" fill="#ff7a1a" text-anchor="middle">提醒</text>
+<g color="#222"><use href="#icon-settings" x="1211.25" y="850" width="28" height="28"/></g>
+<text x="1225.25" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">设置</text>
+<rect x="918" y="210" width="322" height="132" rx="10" fill="url(#alertGrad)" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="962" y="250" font-size="25" font-weight="900" fill="#fff" text-anchor="start">⚠</text>
+<text x="1002" y="250" font-size="24" font-weight="900" fill="#fff" text-anchor="start">【注意】</text>
+<text x="938" y="290" font-size="22" font-weight="900" fill="#fff" text-anchor="start">厨余垃圾桶已满载！</text>
+<text x="938" y="322" font-size="16" font-weight="900" fill="#fff" text-anchor="start">95%</text>
+<rect x="984" y="309" width="206" height="12" rx="8" fill="rgba(255,255,255,.7)" stroke="none" stroke-width="0"/>
+<rect x="984" y="309" width="196" height="12" rx="8" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="918" y="370" width="322" height="88" rx="9" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<circle cx="956" cy="414" r="22" fill="#e8f3ff"/>
+<g color="#2f80ed"><use href="#icon-recycle" x="942" y="400" width="28" height="28"/></g>
+<text x="988" y="405" font-size="19" font-weight="800" fill="#111" text-anchor="start">打包完成提示</text>
+<text x="988" y="432" font-size="17" font-weight="800" fill="#111" text-anchor="start">可回收物</text>
+<text x="1196" y="405" font-size="16" font-weight="400" fill="#555" text-anchor="start">10:05</text>
+<rect x="918" y="472" width="322" height="88" rx="9" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<circle cx="956" cy="516" r="22" fill="#fff2df"/>
+<g color="#fb8728"><use href="#icon-wrench" x="942" y="502" width="28" height="28"/></g>
+<text x="988" y="507" font-size="19" font-weight="800" fill="#111" text-anchor="start">维护提醒</text>
+<text x="988" y="534" font-size="17" font-weight="800" fill="#111" text-anchor="start">有害垃圾袋不足</text>
+<rect x="918" y="574" width="322" height="88" rx="9" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<circle cx="956" cy="618" r="22" fill="#ffe4e7"/>
+<text x="956" y="626" font-size="24" font-weight="900" fill="#e52f38" text-anchor="middle">!</text>
+<circle cx="1222" cy="618" r="9.5" fill="#e52f38"/>
+<text x="1222" y="623" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">!</text>
+<text x="988" y="609" font-size="19" font-weight="800" fill="#111" text-anchor="start">故障告警</text>
+<text x="988" y="636" font-size="17" font-weight="800" fill="#111" text-anchor="start">传感器连接异常</text>
+<rect x="1308" y="70" width="390" height="844" rx="28" fill="url(#screenBg)" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="1332" y="99" font-size="14" font-weight="700">10:09</text>
+<text x="1626" y="99" font-size="12" font-weight="700">▮▮▮ ︿ ▰</text>
+<path d="M1308 70h390v148c0 24-20 44-44 44H1352c-24 0-44-20-44-44V70Z" fill="url(#orangeGrad)"/>
+<text x="1503" y="151" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">设备控制</text>
+<rect x="1308" y="842" width="390" height="72" rx="0" fill="rgba(255,255,255,0.96)" stroke="rgba(0,0,0,.08)" stroke-width="1"/>
+<g color="#222"><use href="#icon-home" x="1342.75" y="850" width="28" height="28"/></g>
+<text x="1356.75" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">首页</text>
+<g color="#222"><use href="#icon-stats" x="1440.25" y="850" width="28" height="28"/></g>
+<text x="1454.25" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">统计</text>
+<g color="#222"><use href="#icon-bell" x="1537.75" y="850" width="28" height="28"/></g>
+<text x="1551.75" y="892" font-size="12" font-weight="700" fill="#222" text-anchor="middle">提醒</text>
+<g color="#ff7a1a"><use href="#icon-settings" x="1635.25" y="850" width="28" height="28"/></g>
+<text x="1649.25" y="892" font-size="12" font-weight="700" fill="#ff7a1a" text-anchor="middle">设置</text>
+<rect x="1342" y="210" width="322" height="118" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<circle cx="1395" cy="256" r="29" fill="#ff7a1a" filter="url(#softShadow)"/>
+<g color="#fff"><use href="#icon-power" x="1378" y="239" width="34" height="34"/></g>
+<text x="1395" y="307" font-size="15" font-weight="800" fill="#111" text-anchor="middle">一键复位</text>
+<circle cx="1493" cy="256" r="29" fill="#ff7a1a" filter="url(#softShadow)"/>
+<g color="#fff"><use href="#icon-package" x="1476" y="239" width="34" height="34"/></g>
+<text x="1493" y="307" font-size="15" font-weight="800" fill="#111" text-anchor="middle">启动打包</text>
+<circle cx="1591" cy="256" r="29" fill="#aaa" filter="url(#softShadow)"/>
+<g color="#fff"><use href="#icon-refresh" x="1574" y="239" width="34" height="34"/></g>
+<text x="1591" y="307" font-size="15" font-weight="800" fill="#111" text-anchor="middle">数据刷新</text>
+<rect x="1342" y="352" width="322" height="62" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="1360" y="390" font-size="17" font-weight="800" fill="#111" text-anchor="start">满载百分比</text>
+<text x="1628" y="390" font-size="20" font-weight="800" fill="#ff7a1a" text-anchor="end">85%</text>
+<rect x="1342" y="428" width="322" height="64" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="1360" y="468" font-size="17" font-weight="800" fill="#111" text-anchor="start">消息提醒开关</text>
+<rect x="1600" y="445" width="55" height="30" rx="15" fill="#ff7a1a" stroke="none" stroke-width="0"/>
+<circle cx="1639" cy="460" r="12" fill="#fff" filter="url(#softShadow)"/>
+<rect x="1342" y="506" width="322" height="210" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="1360" y="536" font-size="18" font-weight="800" fill="#111" text-anchor="start">满点设定</text>
+<text x="1360" y="575" font-size="16" font-weight="800" fill="#111" text-anchor="start">可回收物</text>
+<rect x="1444" y="567" width="180" height="8" rx="4" fill="#dadada" stroke="none" stroke-width="0"/>
+<rect x="1444" y="567" width="140.4" height="8" rx="4" fill="#ff7a1a" stroke="none" stroke-width="0"/>
+<circle cx="1584.4" cy="571" r="11" fill="#fff" filter="url(#softShadow)"/>
+<text x="1360" y="613" font-size="16" font-weight="800" fill="#111" text-anchor="start">厨余垃圾</text>
+<rect x="1444" y="605" width="180" height="8" rx="4" fill="#dadada" stroke="none" stroke-width="0"/>
+<rect x="1444" y="605" width="117.0" height="8" rx="4" fill="#ff7a1a" stroke="none" stroke-width="0"/>
+<circle cx="1561.0" cy="609" r="11" fill="#fff" filter="url(#softShadow)"/>
+<text x="1360" y="651" font-size="16" font-weight="800" fill="#111" text-anchor="start">有害垃圾</text>
+<rect x="1444" y="643" width="180" height="8" rx="4" fill="#dadada" stroke="none" stroke-width="0"/>
+<rect x="1444" y="643" width="36.0" height="8" rx="4" fill="#ff7a1a" stroke="none" stroke-width="0"/>
+<circle cx="1480.0" cy="647" r="11" fill="#fff" filter="url(#softShadow)"/>
+<text x="1360" y="689" font-size="16" font-weight="800" fill="#111" text-anchor="start">其他垃圾</text>
+<rect x="1444" y="681" width="180" height="8" rx="4" fill="#dadada" stroke="none" stroke-width="0"/>
+<rect x="1444" y="681" width="99.0" height="8" rx="4" fill="#ff7a1a" stroke="none" stroke-width="0"/>
+<circle cx="1543.0" cy="685" r="11" fill="#fff" filter="url(#softShadow)"/>
+<rect x="1342" y="730" width="322" height="56" rx="12" fill="#fff" stroke="none" stroke-width="0" filter="url(#shadow)"/>
+<text x="1360" y="765" font-size="18" font-weight="800" fill="#111" text-anchor="start">数据同步</text>
+<text x="1640" y="766" font-size="30" font-weight="500" fill="#bbb" text-anchor="start">›</text>
+</svg>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>二大学院竞赛项目 UI 可编辑界面 v2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute;left:-9999px;overflow:hidden">
+    <defs>
+      <symbol id="icon-bin-smart" viewBox="0 0 128 128">
+        <path d="M45 28h38l5 12H40l5-12Z" fill="#fff0d9" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="36" y="39" width="56" height="10" rx="3" fill="#ff9828" stroke="#555" stroke-width="5"/>
+        <path d="M43 49h42l-5 61H48L43 49Z" fill="#f7f7f7" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
+        <g transform="translate(51 64) scale(.44)" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M29 8 18 27h11"/>
+          <path d="m18 27 2-11"/>
+          <path d="M37 10h9l12 21"/>
+          <path d="m58 31-10-4"/>
+          <path d="M52 43 45 55H22"/>
+          <path d="m22 55 8-8"/>
+          <path d="M12 43 7 35l8-14"/>
+          <path d="m7 35 11-2"/>
+        </g>
+        <path d="M93 28c12 3 21 12 24 24M93 39c7 2 12 7 14 14" fill="none" stroke="#ff9828" stroke-width="5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-recycle" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M29 9 18 27h12"/>
+          <path d="m18 27 2-12"/>
+          <path d="M37 11h9l11 20"/>
+          <path d="m57 31-11-4"/>
+          <path d="M52 43 45 55H23"/>
+          <path d="m23 55 8-8"/>
+          <path d="M12 43 7 35l8-14"/>
+          <path d="m7 35 12-2"/>
+        </g>
+      </symbol>
+      <symbol id="icon-kitchen" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 44c6 5 17 5 23 0"/>
+          <path d="M17 34c7 6 23 7 33 1"/>
+          <path d="M22 25c3 3 9 5 15 5"/>
+          <path d="M37 14c8 1 13 6 15 14-8 1-15-3-19-10"/>
+          <path d="M31 17c-1 7-6 13-13 16"/>
+          <path d="m45 25 8-6 5 8-8 5"/>
+        </g>
+        <circle cx="14" cy="25" r="3.2" fill="currentColor"/>
+        <circle cx="20" cy="17" r="2.8" fill="currentColor"/>
+        <circle cx="48" cy="46" r="3" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-hazard" viewBox="0 0 64 64">
+        <path d="M18 18h28l-3 36H21L18 18Z" fill="currentColor"/>
+        <path d="M14 14h36M25 10h14" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M26 31 38 43M38 31 26 43" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-other" viewBox="0 0 64 64">
+        <path d="M22 12c5-5 14-4 18 2l3 5 5-3-1 16-15-6 6-3-3-5c-2-3-7-4-10-1l-4 4-5-5 6-4Z" fill="currentColor"/>
+        <path d="M52 38c2 7-2 14-9 16h-8v6L24 49l11-11v7h7c3-1 5-4 4-7l-2-5 7-3 1 8Z" fill="currentColor" opacity=".8"/>
+        <path d="M12 39c-4-6-2-14 4-18l6-4 4 6-6 4c-3 2-4 6-2 9l3 5 5-3-2 16-14-7 6-2-4-6Z" fill="currentColor" opacity=".9"/>
+      </symbol>
+      <symbol id="icon-wrench" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 50 49 16"/>
+          <path d="m44 11 9 9"/>
+          <path d="M20 54 11 45"/>
+          <path d="M16 16 50 50"/>
+          <path d="m47 54 7-7"/>
+          <path d="M10 10h9l3 8-5 5-8-3v-9Z"/>
+        </g>
+      </symbol>
+      <symbol id="icon-package" viewBox="0 0 64 64">
+        <path d="M16 21h32l-4 34H20L16 21Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M22 21c0-8 4-12 10-12s10 4 10 12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M32 30v15M24.5 37.5h15" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-power" viewBox="0 0 64 64"><path d="M32 8v23" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M22 15a23 23 0 1 0 20 0" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></symbol>
+      <symbol id="icon-refresh" viewBox="0 0 64 64"><path d="M49 21a20 20 0 0 0-32-6l-5 5m0 0h12m-12 0V8M15 43a20 20 0 0 0 32 6l5-5m0 0H40m12 0v12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-home" viewBox="0 0 64 64"><path d="M8 30 32 10l24 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 29v25h32V29" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M27 54V39h10v15" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-stats" viewBox="0 0 64 64"><path d="M30 8v24h24C53 19 43 9 30 8Z" fill="none" stroke="currentColor" stroke-width="5"/><path d="M26 14a22 22 0 1 0 22 22H26V14Z" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+      <symbol id="icon-bell" viewBox="0 0 64 64"><path d="M18 47h28l-4-5V29c0-8-4-14-10-14s-10 6-10 14v13l-4 5Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M27 51c2 5 8 5 10 0" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></symbol>
+      <symbol id="icon-settings" viewBox="0 0 64 64"><path d="M28 6h8l3 8a22 22 0 0 1 5 3l8-2 4 7-6 6a22 22 0 0 1 0 8l6 6-4 7-8-2a22 22 0 0 1-5 3l-3 8h-8l-3-8a22 22 0 0 1-5-3l-8 2-4-7 6-6a22 22 0 0 1 0-8l-6-6 4-7 8 2a22 22 0 0 1 5-3l3-8Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle cx="32" cy="32" r="9" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="page-title">
+    <h1 contenteditable="true">二大学院竞赛项目 UI 可编辑界面</h1>
+    <p>v2 已重绘关键图标、滑动条和导航栏状态。文字可直接编辑，图标为 SVG 矢量元素。</p>
+  </header>
+
+  <main class="artboards">
+    <section class="screen" aria-label="智能垃圾桶首页">
+      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="top-hero"><h2 contenteditable="true">智能垃圾桶</h2></div>
+      <div class="content">
+        <div class="card device-card">
+          <svg class="smart-bin" role="img" aria-label="智能垃圾桶图标"><use href="#icon-bin-smart"></use></svg>
+          <p><strong contenteditable="true">设备在线状态：</strong><span class="green" contenteditable="true">在线</span><span class="dot"></span></p>
+          <p><strong contenteditable="true">当前运行状态：</strong><span contenteditable="true">待机</span></p>
+        </div>
+        <div class="card fill-card">
+          <div class="fill-grid">
+            <div class="fill-item"><div class="bar"><span style="height:40%"></span><b>40%</b></div><p contenteditable="true">可回收物</p><small contenteditable="true">40%</small></div>
+            <div class="fill-item"><div class="bar"><span style="height:75%"></span><b>75%</b></div><p contenteditable="true">厨余垃圾</p><small contenteditable="true">75%</small></div>
+            <div class="fill-item"><div class="bar"><span style="height:15%"></span><b>15%</b></div><p contenteditable="true">有害垃圾</p><small contenteditable="true">15%</small></div>
+            <div class="fill-item"><div class="bar"><span style="height:55%"></span><b>55%</b></div><p contenteditable="true">其他垃圾</p><small contenteditable="true">55%</small></div>
+          </div>
+        </div>
+        <div class="card today-card"><span contenteditable="true">今日投放： 25次</span><span contenteditable="true">今日打包： 3次</span></div>
+      </div>
+      <nav class="bottom-nav">
+        <a class="nav-item active"><svg><use href="#icon-home"></use></svg><span>首页</span></a>
+        <a class="nav-item"><svg><use href="#icon-stats"></use></svg><span>统计</span></a>
+        <a class="nav-item"><svg><use href="#icon-bell"></use></svg><span>提醒</span></a>
+        <a class="nav-item"><svg><use href="#icon-settings"></use></svg><span>设置</span></a>
+      </nav>
+    </section>
+
+    <section class="screen" aria-label="分类统计页面">
+      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="top-hero"><h2 contenteditable="true">分类统计</h2></div>
+      <div class="content statistics">
+        <p class="total" contenteditable="true">今日投放总数：112次</p>
+        <div class="category-grid">
+          <div class="category-card blue"><span class="category-icon">♻</span><p contenteditable="true">可回收物</p><b contenteditable="true">35次</b></div>
+          <div class="category-card green-bg"><svg class="category-svg"><use href="#icon-kitchen"></use></svg><p contenteditable="true">厨余垃圾</p><b contenteditable="true">50次</b></div>
+          <div class="category-card red-bg"><svg class="category-svg"><use href="#icon-hazard"></use></svg><p contenteditable="true">有害垃圾</p><b contenteditable="true">5次</b></div>
+          <div class="category-card gray-bg"><svg class="category-svg"><use href="#icon-other"></use></svg><p contenteditable="true">其他垃圾</p><b contenteditable="true">22次</b></div>
+        </div>
+        <div class="card weekly-card">
+          <div class="weekly-head"><strong contenteditable="true">本周投放趋势</strong><span contenteditable="true">10/18–10/24</span></div>
+          <div class="chart-lines"><i></i><i></i><i></i></div>
+          <div class="week-bars">
+            <div><span style="height:70%"></span><small>Mon</small></div><div><span style="height:38%"></span><small>Tue</small></div><div><span style="height:88%"></span><small>Wed</small></div><div><span style="height:55%"></span><small>Thu</small></div><div><span style="height:60%"></span><small>Fri</small></div><div><span style="height:72%"></span><small>Sat</small></div><div><span style="height:42%"></span><small>Sun</small></div>
+          </div>
+        </div>
+      </div>
+      <nav class="bottom-nav">
+        <a class="nav-item"><svg><use href="#icon-home"></use></svg><span>首页</span></a>
+        <a class="nav-item active"><svg><use href="#icon-stats"></use></svg><span>统计</span></a>
+        <a class="nav-item"><svg><use href="#icon-bell"></use></svg><span>提醒</span></a>
+        <a class="nav-item"><svg><use href="#icon-settings"></use></svg><span>设置</span></a>
+      </nav>
+    </section>
+
+    <section class="screen" aria-label="满载提醒页面">
+      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="top-hero"><h2 contenteditable="true">满载提醒</h2></div>
+      <div class="content reminder">
+        <div class="alert-card">
+          <div class="alert-title"><span>⚠</span><b contenteditable="true">【注意】</b></div>
+          <h3 contenteditable="true">厨余垃圾桶已满载！</h3>
+          <div class="progress"><span contenteditable="true">95%</span><div><i style="width:95%"></i></div></div>
+        </div>
+        <div class="message-card"><span class="circle blue-light"><svg><use href="#icon-recycle"></use></svg></span><div><h4 contenteditable="true">打包完成提示</h4><p contenteditable="true">可回收物</p></div><time contenteditable="true">10:05</time></div>
+        <div class="message-card"><span class="circle orange-light"><svg><use href="#icon-wrench"></use></svg></span><div><h4 contenteditable="true">维护提醒</h4><p contenteditable="true">有害垃圾袋不足</p></div></div>
+        <div class="message-card"><span class="circle red-light">!</span><div><h4 contenteditable="true">故障告警</h4><p contenteditable="true">传感器连接异常</p></div><strong class="badge">!</strong></div>
+      </div>
+      <nav class="bottom-nav">
+        <a class="nav-item"><svg><use href="#icon-home"></use></svg><span>首页</span></a>
+        <a class="nav-item"><svg><use href="#icon-stats"></use></svg><span>统计</span></a>
+        <a class="nav-item active"><svg><use href="#icon-bell"></use></svg><span>提醒</span></a>
+        <a class="nav-item"><svg><use href="#icon-settings"></use></svg><span>设置</span></a>
+      </nav>
+    </section>
+
+    <section class="screen" aria-label="设备控制页面">
+      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="top-hero"><h2 contenteditable="true">设备控制</h2></div>
+      <div class="content control">
+        <div class="card action-card">
+          <button><span><svg><use href="#icon-power"></use></svg></span><em contenteditable="true">一键复位</em></button>
+          <button><span><svg><use href="#icon-package"></use></svg></span><em contenteditable="true">启动打包</em></button>
+          <button class="muted"><span><svg><use href="#icon-refresh"></use></svg></span><em contenteditable="true">数据刷新</em></button>
+        </div>
+        <div class="card setting-row"><b contenteditable="true">满载百分比</b><strong contenteditable="true">85%</strong></div>
+        <div class="card setting-row switch-row"><b contenteditable="true">消息提醒开关</b><label class="switch"><input type="checkbox" checked><span></span></label></div>
+        <div class="card slider-card">
+          <h3 contenteditable="true">满点设定</h3>
+          <label>可回收物 <input type="range" value="78" style="--value:78%"></label>
+          <label>厨余垃圾 <input type="range" value="65" style="--value:65%"></label>
+          <label>有害垃圾 <input type="range" value="20" style="--value:20%"></label>
+          <label>其他垃圾 <input type="range" value="55" style="--value:55%"></label>
+        </div>
+        <div class="card sync-row"><b contenteditable="true">数据同步</b><span>›</span></div>
+      </div>
+      <nav class="bottom-nav">
+        <a class="nav-item"><svg><use href="#icon-home"></use></svg><span>首页</span></a>
+        <a class="nav-item"><svg><use href="#icon-stats"></use></svg><span>统计</span></a>
+        <a class="nav-item"><svg><use href="#icon-bell"></use></svg><span>提醒</span></a>
+        <a class="nav-item active"><svg><use href="#icon-settings"></use></svg><span>设置</span></a>
+      </nav>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('input[type="range"]').forEach(function(slider) {
+      const update = () => slider.style.setProperty('--value', slider.value + '%');
+      slider.addEventListener('input', update);
+      update();
+    });
+  </script>
+
+</body>
+</html>
