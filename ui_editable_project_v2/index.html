@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>二大学院竞赛项目 UI 可编辑界面 v2</title>
+  <title>UI 可编辑界面 v2</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -13,16 +13,7 @@
         <path d="M45 28h38l5 12H40l5-12Z" fill="#fff0d9" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
         <rect x="36" y="39" width="56" height="10" rx="3" fill="#ff9828" stroke="#555" stroke-width="5"/>
         <path d="M43 49h42l-5 61H48L43 49Z" fill="#f7f7f7" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
-        <g transform="translate(51 64) scale(.44)" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M29 8 18 27h11"/>
-          <path d="m18 27 2-11"/>
-          <path d="M37 10h9l12 21"/>
-          <path d="m58 31-10-4"/>
-          <path d="M52 43 45 55H22"/>
-          <path d="m22 55 8-8"/>
-          <path d="M12 43 7 35l8-14"/>
-          <path d="m7 35 11-2"/>
-        </g>
+        <text class="smart-bin-recycle" x="64" y="79">♻</text>
         <path d="M93 28c12 3 21 12 24 24M93 39c7 2 12 7 14 14" fill="none" stroke="#ff9828" stroke-width="5" stroke-linecap="round"/>
       </symbol>
       <symbol id="icon-recycle" viewBox="0 0 64 64">
@@ -85,13 +76,13 @@
   </svg>
 
   <header class="page-title">
-    <h1 contenteditable="true">二大学院竞赛项目 UI 可编辑界面</h1>
+    <h1 contenteditable="true"> UI 可编辑界面</h1>
     <p>v2 已重绘关键图标、滑动条和导航栏状态。文字可直接编辑，图标为 SVG 矢量元素。</p>
   </header>
 
   <main class="artboards">
     <section class="screen" aria-label="智能垃圾桶首页">
-      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="status-bar"><span>10:09</span><span class="status-icons"></span></div>
       <div class="top-hero"><h2 contenteditable="true">智能垃圾桶</h2></div>
       <div class="content">
         <div class="card device-card">
@@ -118,7 +109,7 @@
     </section>
 
     <section class="screen" aria-label="分类统计页面">
-      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="status-bar"><span>10:09</span><span class="status-icons"></span></div>
       <div class="top-hero"><h2 contenteditable="true">分类统计</h2></div>
       <div class="content statistics">
         <p class="total" contenteditable="true">今日投放总数：112次</p>
@@ -126,7 +117,7 @@
           <div class="category-card blue"><span class="category-icon">♻</span><p contenteditable="true">可回收物</p><b contenteditable="true">35次</b></div>
           <div class="category-card green-bg"><svg class="category-svg"><use href="#icon-kitchen"></use></svg><p contenteditable="true">厨余垃圾</p><b contenteditable="true">50次</b></div>
           <div class="category-card red-bg"><svg class="category-svg"><use href="#icon-hazard"></use></svg><p contenteditable="true">有害垃圾</p><b contenteditable="true">5次</b></div>
-          <div class="category-card gray-bg"><svg class="category-svg"><use href="#icon-other"></use></svg><p contenteditable="true">其他垃圾</p><b contenteditable="true">22次</b></div>
+          <div class="category-card gray-bg"><span class="category-icon">🗑︎</span><p contenteditable="true">其他垃圾</p><b contenteditable="true">22次</b></div>
         </div>
         <div class="card weekly-card">
           <div class="weekly-head"><strong contenteditable="true">本周投放趋势</strong><span contenteditable="true">10/18–10/24</span></div>
@@ -145,7 +136,7 @@
     </section>
 
     <section class="screen" aria-label="满载提醒页面">
-      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="status-bar"><span>10:09</span><span class="status-icons"></span></div>
       <div class="top-hero"><h2 contenteditable="true">满载提醒</h2></div>
       <div class="content reminder">
         <div class="alert-card">
@@ -153,7 +144,7 @@
           <h3 contenteditable="true">厨余垃圾桶已满载！</h3>
           <div class="progress"><span contenteditable="true">95%</span><div><i style="width:95%"></i></div></div>
         </div>
-        <div class="message-card"><span class="circle blue-light"><svg><use href="#icon-recycle"></use></svg></span><div><h4 contenteditable="true">打包完成提示</h4><p contenteditable="true">可回收物</p></div><time contenteditable="true">10:05</time></div>
+        <div class="message-card"><span class="circle blue-light"><span class="circle-icon">♻</span></span><div><h4 contenteditable="true">打包完成提示</h4><p contenteditable="true">可回收物</p></div><time contenteditable="true">10:05</time></div>
         <div class="message-card"><span class="circle orange-light"><svg><use href="#icon-wrench"></use></svg></span><div><h4 contenteditable="true">维护提醒</h4><p contenteditable="true">有害垃圾袋不足</p></div></div>
         <div class="message-card"><span class="circle red-light">!</span><div><h4 contenteditable="true">故障告警</h4><p contenteditable="true">传感器连接异常</p></div><strong class="badge">!</strong></div>
       </div>
@@ -166,13 +157,13 @@
     </section>
 
     <section class="screen" aria-label="设备控制页面">
-      <div class="status-bar"><span>10:09</span><span class="status-icons">▮▮▮ ︿ ▰</span></div>
+      <div class="status-bar"><span>10:09</span><span class="status-icons"></span></div>
       <div class="top-hero"><h2 contenteditable="true">设备控制</h2></div>
       <div class="content control">
         <div class="card action-card">
           <button><span><svg><use href="#icon-power"></use></svg></span><em contenteditable="true">一键复位</em></button>
           <button><span><svg><use href="#icon-package"></use></svg></span><em contenteditable="true">启动打包</em></button>
-          <button class="muted"><span><svg><use href="#icon-refresh"></use></svg></span><em contenteditable="true">数据刷新</em></button>
+          <button class="muted"><span><span class="button-icon">↻</span></span><em contenteditable="true">数据刷新</em></button>
         </div>
         <div class="card setting-row"><b contenteditable="true">满载百分比</b><strong contenteditable="true">85%</strong></div>
         <div class="card setting-row switch-row"><b contenteditable="true">消息提醒开关</b><label class="switch"><input type="checkbox" checked><span></span></label></div>
